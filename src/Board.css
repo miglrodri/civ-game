@@ -1,0 +1,34 @@
+.board-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: #181818;
+  user-select: none;
+}
+
+.board-grid {
+  margin: 0 auto;
+  box-shadow: 0 0 8px #000a;
+}
+
+.block {
+  box-sizing: border-box;
+  border: 1px solid #333;
+  transition: background 0.2s;
+}
+
+.block-water {
+  background: #3a7bd5;
+}
+.block-terrain {
+  background: #6b8e23;
+}
+.block-sand {
+  background: #e2c275;
+}
+.block-trees {
+  background: #228b22;
+}
+.block-mine {
+  background: #888;
+}
